@@ -1,64 +1,67 @@
-# GEN-AI Roadmap
+# AI + GenAI Engineer Roadmap
 
-A structured learning and portfolio roadmap for developing AI Engineer and Generative AI/LLM Engineer skills through concepts, projects, experiments, and deployment practice.
+A practical learning and project repository for building toward AI Engineer + Generative AI/LLM Engineer roles through implementation, experiments, debugging and deployment.
 
-## Repository organization
+> Repository type: learning + project portfolio. This is not a single product or production platform.
 
-```text
-Learning/
-├── Machine_Learning/Concepts and Projects
-├── Neural_Networks/Concepts and Projects
-├── GPU_Engineering/Concepts
-└── NLP/Concepts
+## Engineering path
 
-Data/
-├── Raw/
-└── ResumeShortlister/
+Python / Software Engineering → NumPy / Pandas / Practical Math → scikit-learn → PyTorch → Transformers → Tokenization / Embeddings → Open Models → RAG / Vector Search → Agents / Tool Calling → LangGraph / MCP → LoRA / QLoRA → Quantization → Inference / APIs → Docker / MLOps → System Design.
 
-Tools/AI_Assistants/
-```
+## Current practical work
 
-Keep lessons in the matching `Learning/<subject>/Concepts` directory, experiments in that subject's `Projects` directory, and datasets under `Data/`.
+### Machine Learning
 
-## Learning tracks
+- scikit-learn classification workflows.
+- Feature preprocessing and evaluation.
+- Cross-validation and hyperparameter tuning.
+- Reproducible experiments.
 
-### Track A — AI Engineer
+### PyTorch / neural networks
 
-Covers Python and ML foundations, PyTorch, CNNs, NLP, computer vision, fine-tuning, MLOps, FastAPI inference services, and a multimodal document-intelligence capstone.
+Hands-on work includes tensors, datasets, activations, MLPs, training loops, loss tracking, Titanic classification and CIFAR-10 experiments.
 
-### Track B — GenAI and LLM Engineer
+### GPU engineering
 
-Covers transformers, tokenization, embeddings, RAG, prompt engineering, agents, LangChain, LlamaIndex, LangGraph, MCP, fine-tuning, quantization, evaluation, and production concerns.
+The roadmap includes hands-on NVIDIA GPU work, including the DGX Spark lab environment, CUDA/PyTorch setup, CPU vs GPU comparisons, memory observations and inference/training experiments.
 
-## Shared foundations
+### GenAI / LLM engineering
 
-- Python, OOP, file I/O, and virtual environments.
-- Git and GitHub workflows.
-- Linear algebra, probability, statistics, and SQL.
-- Introductory scikit-learn workflows.
-- Reproducible experiments and clear technical notes.
+The project direction includes Transformers, Hugging Face, embeddings, RAG, prompt engineering, LangChain, LlamaIndex, agents, LangGraph, MCP, LoRA/QLoRA, quantization and model serving.
 
-## GPU and lab practice
+## Example project areas
 
-The roadmap documents NVIDIA DGX Spark as a lab environment for GPU validation, training and inference experiments, CPU/GPU comparisons, memory observations, and benchmark recording.
+- ResumeShortlister ML experiments.
+- PyTorch tabular classification.
+- Computer-vision experiments.
+- LLM API experiments.
+- Local/offline AI workflows.
+- Future RAG, agent and fine-tuning projects.
 
-## Environment variables
+## Learning rule
 
-Some examples read API credentials from environment variables. Set them locally rather than committing secrets:
+WHAT → WHY → HOW → IMPLEMENT → DEBUG → EXPLAIN → EVALUATE → DEPLOY.
 
-```powershell
-$env:NEWS_API_KEY = "your-news-api-key"
-$env:DETECT_LANGUAGE_API_KEY = "your-detect-language-api-key"
-```
+Theory is included when it helps with building, debugging, optimization or explanation.
 
-## Portfolio expectations
+## Reproducibility
 
-Projects should explain the problem, data, model choice, architecture, trade-offs, evaluation results, setup, and deployment considerations. Keep each project focused on one problem and update its documentation as the implementation changes.
+Record the dataset/source, preprocessing, architecture, hyperparameters, random seed when relevant, evaluation split, metrics, hardware/runtime and known limitations for serious experiments.
+
+## Secrets
+
+API keys belong in environment variables, never in the repository.
 
 ## Status
 
-This repository is a learning roadmap and collection of study/project materials, not a single deployable application. Individual projects may have their own requirements and README files.
+The repository is intentionally iterative. Some areas are completed study material, some are experiments and some are future learning tracks.
 
 ## License
 
-This project is released under the MIT License. See [LICENSE](LICENSE).
+MIT License. See LICENSE.
+
+## Author
+
+Paladugu Ganesh Naidu
+
+Repository: https://github.com/paladuguganeshnaidu/Ai-GenAi-Engineer
