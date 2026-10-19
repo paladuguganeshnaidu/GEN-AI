@@ -1,0 +1,13 @@
+{
+    "dataset": "IMDb Large Movie Review Dataset",
+    "model": "TF-IDF + Logistic Regression",
+    "train_samples": 25000,
+    "test_samples": 25000,
+    "tfidf_features": 100000,
+    "accuracy": 0.90572,
+    "precision": 0.9045226130653267,
+    "recall": 0.9072,
+    "f1_score": 0.9058593281942725,
+    "roc_auc": 0.9664421312,
+    "training_seconds": 53.47905950003769
+}

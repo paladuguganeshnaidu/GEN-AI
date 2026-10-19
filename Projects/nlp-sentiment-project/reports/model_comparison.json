@@ -1,0 +1,45 @@
+{
+    "dataset": "IMDb Large Movie Review Dataset",
+    "training_samples": 20000,
+    "validation_samples": 5000,
+    "tfidf_features": 30000,
+    "ranking_metric": "validation_f1_score",
+    "results": [
+        {
+            "model": "Logistic Regression",
+            "accuracy": 0.8946,
+            "precision": 0.88762278978389,
+            "recall": 0.9036,
+            "f1_score": 0.8955401387512388,
+            "roc_auc": 0.9608108799999999,
+            "training_seconds": 1.33
+        },
+        {
+            "model": "Linear SVM",
+            "accuracy": 0.8948,
+            "precision": 0.8895027624309392,
+            "recall": 0.9016,
+            "f1_score": 0.8955105284068335,
+            "roc_auc": 0.95960256,
+            "training_seconds": 0.93
+        },
+        {
+            "model": "Multinomial Naive Bayes",
+            "accuracy": 0.8694,
+            "precision": 0.8695478191276511,
+            "recall": 0.8692,
+            "f1_score": 0.869373874774955,
+            "roc_auc": 0.9432936,
+            "training_seconds": 0.08
+        },
+        {
+            "model": "Random Forest",
+            "accuracy": 0.8318,
+            "precision": 0.8107905582615211,
+            "recall": 0.8656,
+            "f1_score": 0.8372992841942348,
+            "roc_auc": 0.9141792000000001,
+            "training_seconds": 10.41
+        }
+    ]
+}
